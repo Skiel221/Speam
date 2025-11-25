@@ -1,0 +1,15 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+  --bg: #132440;
+  --bg-secondary: #16476A;
+  --panel: #16476A;
+  --text: #f5f5f5;
+  --text-secondary: #d1d5db;
+  --border: #0d192c;
+}
