@@ -1,0 +1,88 @@
+:root {
+  --bg: #f4f4f5;
+  --panel: #ffffff;
+  --text: #111111;
+  --muted: #6b7280;
+  --border: #d1d5db;
+  --accent: #111111;
+}
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+
+.auth-card {
+  width: 360px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.auth-title {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.auth-input {
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+}
+
+.auth-input:focus {
+  border-color: #9ca3af;
+}
+
+.auth-button {
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.auth-button.primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.auth-button.primary:hover {
+  filter: brightness(1.1);
+}
+
+.auth-button.secondary {
+  background: transparent;
+  color: var(--muted);
+}
+
+.auth-button.secondary:hover {
+  color: var(--text);
+}
+
+@media (max-width: 420px) {
+  .auth-card { width: 92vw; }
+}
+
